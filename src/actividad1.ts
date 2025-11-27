@@ -15,4 +15,4 @@ let myProduct: Product = {
     price: 1200
 };
 
-console.log(productName, productPrice, productId, myProduct);
+console.log("ACTIVIDAD 1:", "Nombre del producto:", productName, ", Precio del producto:", productPrice, ", Id del producto:", productId, ", Objeto con datos:", myProduct);
