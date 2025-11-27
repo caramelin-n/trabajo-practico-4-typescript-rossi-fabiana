@@ -1,0 +1,27 @@
+{
+  "name": "typescript",
+  "version": "1.0.0",
+  "description": "\"# trabajo-practico-4-typescript-rossi-fabiana\"",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx watch src/app.ts",
+    "build": "tsc",
+    "start": "node dist/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/caramelin-n/trabajo-practico-4-typescript-rossi-fabiana.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/caramelin-n/trabajo-practico-4-typescript-rossi-fabiana/issues"
+  },
+  "homepage": "https://github.com/caramelin-n/trabajo-practico-4-typescript-rossi-fabiana#readme",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
